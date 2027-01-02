@@ -1,0 +1,14 @@
+[package]
+name = "bedrock-particles-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Rust core for the headless Bedrock particle editor (same CLI/JSON contract as the Node.js core)."
+license = "MIT"
+
+[[bin]]
+name = "bedrock-particles"
+path = "src/main.rs"
+
+# Dependency-free: crates.io is unreachable in this environment, and the
+# canonical model is JSON, which is implemented in-tree (src/json.rs).
+[dependencies]
