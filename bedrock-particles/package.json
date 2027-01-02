@@ -1,0 +1,18 @@
+{
+  "name": "bedrock-particles",
+  "version": "0.1.0",
+  "description": "Headless, AI-oriented editor for Minecraft: Bedrock Edition particle effects (create, inspect, edit, validate, export resource packs).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "bedrock-particles": "./src/main.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/check-syntax.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {}
+}
